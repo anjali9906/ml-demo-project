@@ -8,4 +8,6 @@ We're trying to showcase one demo project in ML and connect with git.
 
 ## ML Model use
 - The dataset is experimented with Decision Tree, Logistic and Random Forest.
-  
+
+## Prediction
+- We made prediction on Target feature which tells whether HCP did fraud or not
