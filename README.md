@@ -1,5 +1,5 @@
 # ml-demo-project
-We're trying to showcase one demo project in ML and connect with git.
+We're trying to show one demo project in ML and connect with git.
 
 ## Dataset used
 - The dataset used is Healthcare data obtained from cms.gov.
